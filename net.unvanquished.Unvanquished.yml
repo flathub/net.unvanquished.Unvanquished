@@ -43,6 +43,8 @@ modules:
       - type: git
         url: https://github.com/DaemonEngine/Daemon.git
         tag: unvanquished/0.56.2
+      - type: patch
+        path: nettle4-digest.patch
       - type: file
         path: net.unvanquished.Unvanquished.metainfo.xml
       - type: file
